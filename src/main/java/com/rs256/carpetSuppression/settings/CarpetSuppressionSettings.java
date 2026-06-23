@@ -9,15 +9,11 @@ import net.minecraft.commands.CommandSourceStack;
 
 import static carpet.api.settings.RuleCategory.CREATIVE;
 
-public class CarpetSuppressionSettings
-{
-    public static class Carpet
-    {
-        private static class CheckValue extends Validator<Integer>
-        {
+public class CarpetSuppressionSettings {
+    public static class Carpet {
+        private static class CheckValue extends Validator<Integer> {
             @Override
-            public Integer validate(CommandSourceStack source, CarpetRule<Integer> currentRule, Integer newValue, String typedString)
-            {
+            public Integer validate(CommandSourceStack source, CarpetRule<Integer> currentRule, Integer newValue, String typedString) {
                 Messenger.m(source, "rb Congrats, you just changed a setting to "+newValue);
                 return newValue < 20000000 ? newValue : null;
             }
@@ -34,10 +30,8 @@ public class CarpetSuppressionSettings
         public static boolean makarena = false;
     }
 
-    public static class Own
-    {
-        public enum Option
-        {
+    public static class Own {
+        public enum Option {
             OPTION_A, OPTION_B, OPTION_C
         }
 

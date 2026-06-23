@@ -7,10 +7,8 @@ import net.minecraft.commands.CommandSourceStack;
 
 import static net.minecraft.commands.Commands.literal;
 
-public class TemplateCommand
-{
-    public static void register(CommandDispatcher<CommandSourceStack> dispatcher)
-    {
+public class TemplateCommand {
+    public static void register(CommandDispatcher<CommandSourceStack> dispatcher) {
         dispatcher.register(literal("testcommand").
                 then(literal("first").
                         executes( (c)-> {
@@ -22,8 +20,7 @@ public class TemplateCommand
 
     }
 
-    private static int listSettings(CommandSourceStack source)
-    {
+    private static int listSettings(CommandSourceStack source) {
         Messenger.m(source, "w Here is all the settings we manage:");
         Messenger.m(source, "w Own stuff:");
         Messenger.m(source, "w  - boolean: "+ CarpetSuppressionSettings.Own.boolSetting);
